@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <h2 class="logo">T.Tanujan.</h2>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+        <button id="menuToggle" class="menu-btn" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <p class="eyebrow">Frontend • Full Stack • UI Builder</p>
+        <h1>Hello, I'm <span class="highlight">Tanujan</span></h1>
+        <h2>I am a <span id="typing"></span></h2>
+        <p>
+          I build clean, responsive websites and web applications using HTML, CSS,
+          JavaScript, React, and modern frontend tooling.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="assets/profile.svg" alt="Profile illustration" />
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container narrow">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-text">
+        I am a passionate developer who enjoys creating modern, user-friendly,
+        and visually polished digital experiences. I focus on performance,
+        usability, and writing maintainable code for real-world projects.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">HTML5</div>
+        <div class="skill-card">CSS3</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">Responsive Design</div>
+        <div class="skill-card">React</div>
+        <div class="skill-card">Git & GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="assets/project-1.svg" alt="Portfolio Website preview" />
+          <h3>Portfolio Website</h3>
+          <p>A responsive personal portfolio built with semantic HTML, CSS, and JavaScript.</p>
+          <a href="#" class="project-link">Live Demo</a>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/project-2.svg" alt="Todo App preview" />
+          <h3>Todo App</h3>
+          <p>A lightweight task manager with a modern layout and local UI interactions.</p>
+          <a href="#" class="project-link">Live Demo</a>
+        </article>
+
+        <article class="project-card">
+          <img src="assets/project-3.svg" alt="Landing Page preview" />
+          <h3>Landing Page</h3>
+          <p>A stylish landing page with strong visual hierarchy and smooth section flow.</p>
+          <a href="#" class="project-link">Live Demo</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt">
+    <div class="container narrow">
+      <h2 class="section-title">Contact Me</h2>
+      <form class="contact-form" id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+      <p id="formMessage" class="form-message"></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Your Name. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
