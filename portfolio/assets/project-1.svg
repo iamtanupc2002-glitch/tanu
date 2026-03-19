@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" fill="none">
-  <rect width="400" height="220" fill="#DCE9FF"/>
-  <rect x="42" y="34" width="316" height="152" rx="18" fill="#fff"/>
-  <rect x="62" y="58" width="150" height="18" rx="9" fill="#2563EB" opacity="0.3"/>
-  <rect x="62" y="90" width="270" height="12" rx="6" fill="#CBD5E1"/>
-  <rect x="62" y="114" width="220" height="12" rx="6" fill="#CBD5E1"/>
-  <rect x="62" y="144" width="84" height="24" rx="12" fill="#2563EB"/>
-  <text x="200" y="206" text-anchor="middle" fill="#1E3A8A" font-family="Arial, sans-serif" font-size="20" font-weight="700">Project 01</text>
-</svg>
